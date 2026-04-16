@@ -13,7 +13,7 @@ const PumpMap = () => {
           className="object-cover object-center"
         />
       </div>
-      <div className="flex flex-col gap-4 max-w-174.5 w-full ">
+      <div className="flex flex-col gap-4 max-w-174.5 w-full md:text-left text-center ">
         <Heading
           heading={"PUMPMAP"}
           className={"text-2xl lg:text-4xl"}

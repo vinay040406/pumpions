@@ -16,7 +16,7 @@ const MeetPumpions = () => {
       >
         {/* Mobile bg */}
         <Image
-          src="/images/webp/meet-pumpions-bg-sm.png"
+          src="/images/png/meet-pumpions-bg-sm.png"
           alt="background"
           fill
           className="object-fill sm:hidden rounded-xl"
@@ -30,7 +30,7 @@ const MeetPumpions = () => {
         />
 
         {/* Content */}
-        <div className="relative z-10 flex flex-col items-center gap-3 sm:gap-4 text-center">
+        <div className="relative z-10 flex flex-col items-center  gap-3 sm:gap-4 text-center ">
           <Heading
             heading={"MEET THE PUMPIONS"}
             className="text-xl md:text-2xl lg:text-4xl"
